@@ -7,6 +7,14 @@ csaoriは特に配布パッケージの提供はしておりませんので、gi
 
 更新履歴は ChangeLog で。
 
+csaoriプロジェクトで製作したSAORI群は以下にあります。
+
+https://drive.google.com/open?id=0B0yCcgxQctDAblpzWXg1bC1fUGM
+
+古いものは以下も探してみてください。
+
+https://code.google.com/archive/p/csaori/downloads
+
 # バグ報告・機能提案 #
 
 作成中。
