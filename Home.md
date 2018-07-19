@@ -7,7 +7,9 @@ csaoriは特に配布パッケージの提供はしておりませんので、gi
 
 更新履歴は ChangeLog で。
 
-csaoriプロジェクトで製作したSAORI群は以下にあります。
+csaoriプロジェクトで製作したSAORI群は以下のどちらかにあります。
+
+https://github.com/ponapalt/csaori/releases
 
 https://drive.google.com/open?id=0B0yCcgxQctDAblpzWXg1bC1fUGM
 
